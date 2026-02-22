@@ -1,0 +1,18 @@
+title: "Marc Hummel - blog"
+description: ""
+url: "https://bubjafrig49534.github.io"
+baseurl: "/blog"
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+
+# Build settings
+markdown: kramdown
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
